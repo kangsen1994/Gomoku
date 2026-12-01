@@ -1,0 +1,18 @@
+{
+  "name": "gomoku",
+  "version": "1.0.0",
+  "private": true,
+  "description": "五子棋对战应用：人机 / 局域网 / 联网，单容器 Node.js + WebSocket",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test \"test/**/*.test.js\""
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  },
+  "license": "MIT"
+}
